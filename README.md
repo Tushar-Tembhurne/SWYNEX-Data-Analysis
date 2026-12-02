@@ -30,5 +30,5 @@ Task 1 submission for the **Data Analysis Internship** at **SWYNEX Technologies*
 ## Files in Repository
 - `retail_store_sales.csv` — Raw dataset
 - `cleaned_retail_sales.csv` — Cleaned dataset
-- `cleaning_sales.ipynb` / `cleaning_sales.py` — Data cleaning code
+- `cleaning_sales.ipynb` — Data cleaning code
 - `README.md` — Project documentation
